@@ -2,14 +2,27 @@
 
 <div align="center">
 
-![Type](https://img.shields.io/badge/Architecture-Biomorphic%20Design%20Language-blueviolet.svg?style=flat-square)
-![Status](https://img.shields.io/badge/Status-100%25%20Operational-brightgreen.svg?style=flat-square)
-![Stack](https://img.shields.io/badge/Stack-Pure%20HTML5%20%2F%20CSS3%20%2F%20JS-cyan.svg?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)
+<p align="center">
+  <img src="assets/thumbnail.jpg" alt="Neural Biomorphic Reactor Cybernetic Engine" width="100%" />
+</p>
+
+[![Author](https://img.shields.io/badge/Author-Zaheer%20Abbas%20Orakzai-indigo.svg?style=for-the-badge&logo=github)](https://github.com/ZaheerAbbasOrakzai)
+[![Architecture](https://img.shields.io/badge/Architecture-Biomorphic%20Design%20Language-blueviolet.svg?style=for-the-badge)](index.html)
+[![Stack](https://img.shields.io/badge/Stack-Pure%20HTML5%20%2F%20CSS3%20%2F%20JS-cyan.svg?style=for-the-badge)](index.html)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 **Client-Side Biotic Intelligence Interface & Dashboard**
 
 </div>
+
+---
+
+## 🌐 Interactive Physical Web Interface
+
+```bash
+# Open interactive cybernetic dashboard in your browser
+start index.html
+```
 
 ---
 
